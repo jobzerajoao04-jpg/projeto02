@@ -1,3 +1,2 @@
 # projeto02
 
-s
